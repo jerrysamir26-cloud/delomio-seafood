@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>De lo Mío Seafood Bar</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #000;
+    color: #fff;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: #000;
+    border-bottom: 2px solid gold;
+}
+
+header h1 {
+    color: gold;
+    font-size: 40px;
+    margin: 0;
+}
+
+header p {
+    color: #ccc;
+    font-size: 18px;
+}
+
+nav {
+    text-align: center;
+    padding: 15px;
+    background: #111;
+}
+
+nav a {
+    color: gold;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    color: gold;
+    border-bottom: 1px solid gold;
+    padding-bottom: 10px;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.card {
+    background: #111;
+    padding: 20px;
+    border: 1px solid gold;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid gold;
+    background: #000;
+}
+button {
+    background: gold;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>De lo Mío Seafood Bar</h1>
+    <p>Sabor auténtico del mar al estilo dominicano</p>
+</header>
+
+<nav>
+    <a href="#menu">Menú</a>
+    <a href="#bebidas">Bebidas</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="menu">
+    <h2>🍽️ Menú</h2>
+
+    <div class="menu">
+        <div class="card">
+            <h3>Entradas</h3>
+            <p>Ceviche mixto</p>
+            <p>Cazuela de mariscos</p>
+            <p>Ensalada César</p>
+            <p>Pan con ajo</p>
+        </div>
+
+        <div class="card">
+            <h3>Plato Fuerte</h3>
+            <p>Camarones al ajillo</p>
+            <p>Pulpo a la criolla</p>
+            <p>Pescado frito</p>
+            <p>Mariscos mixtos</p>
+        </div>
+    </div>
+</section>
+
+<section id="bebidas">
+    <h2>🍹 Bebidas</h2>
+
+    <div class="menu">
+        <div class="card">
+            <h3>Cócteles</h3>
+            <p>Blue Coco Bliss</p>
+            <p>De lo Mío Colada</p>
+            <p>Mojito clásico</p>
+            <p>Piña colada</p>
+        </div>
+
+        <div class="card">
+            <h3>Otras bebidas</h3>
+            <p>Cervezas</p>
+            <p>Jugos naturales</p>
+            <p>Smoothies</p>
+            <p>Refrescos</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>⭐ Especial del Día</h2>
+    <p>Disponible todos los días de 12:00 PM a 2:00 PM</p>
+</section>
+
+<section id="contacto">
+    <h2>📞 Contacto</h2>
+    <p>📱 +1 809-875-2546</p>
+    <p>📍 Santo Domingo, República Dominicana</p>
+    <button onclick="alert('Gracias por contactar De lo Mío')">
+        Contactar
+    </button>
+</section>
+
+<footer>
+    <p>© 2026 De lo Mío Seafood Bar - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
